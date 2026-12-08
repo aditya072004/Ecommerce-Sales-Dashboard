@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Ship_Date,Customer_ID,Customer_Name,Segment,Region,Category,Sub_Category,Quantity,Sales_Amount,Profit,Cost
+1000,11-12-2024 21:25,16-12-2024 21:25,204,Customer_1,Consumer,East,Electronics,Laptop,8,2169.48,73.62,2095.86
+1001,16-10-2024 15:05,19-10-2024 15:05,313,Customer_47,Home Office,North,Clothing,Shirt,10,1085.46,983.64,101.82
+1002,11-04-2024 08:21,12-04-2024 08:21,366,Customer_69,Home Office,North,Furniture,Shirt,2,1447.68,121.98,1325.7
+1003,18-04-2024 02:57,25-04-2024 02:57,286,Customer_58,Home Office,South,Furniture,Chair,5,2030.48,145.46,1885.02
+1004,10-05-2024 17:49,15-05-2024 17:49,234,Customer_39,Home Office,South,Furniture,Phone,1,3244.85,861.24,2383.61
+1005,10-04-2024 16:47,11-04-2024 16:47,376,Customer_13,Home Office,East,Clothing,Laptop,1,2792.65,901.17,1891.48
+1006,18-12-2024 15:14,20-12-2024 15:14,315,Customer_73,Corporate,East,Clothing,Phone,10,1884.54,404.69,1479.85
+1007,11-06-2024 11:53,14-06-2024 11:53,234,Customer_49,Home Office,East,Electronics,Shirt,10,4388.07,265.54,4122.53
+1008,07-10-2024 17:21,11-10-2024 17:21,280,Customer_15,Consumer,North,Furniture,Laptop,2,2001.92,429.63,1572.29
+1009,12-09-2024 03:06,13-09-2024 03:06,299,Customer_24,Consumer,East,Clothing,Table,4,2761.54,671.08,2090.46
+1010,10-03-2024 04:23,11-03-2024 04:23,394,Customer_61,Corporate,East,Electronics,Chair,3,2908.47,638.17,2270.3
+1011,26-09-2024 05:26,28-09-2024 05:26,225,Customer_7,Home Office,South,Electronics,Laptop,9,2527.54,502.62,2024.92
+1012,13-02-2024 12:40,16-02-2024 12:40,272,Customer_49,Corporate,South,Electronics,Shirt,10,2908,102.65,2805.35
+1013,27-07-2024 14:05,01-08-2024 14:05,333,Customer_26,Consumer,West,Furniture,Shirt,7,2085.4,290.16,1795.24
+1014,24-05-2024 12:30,25-05-2024 12:30,320,Customer_77,Consumer,North,Clothing,Phone,9,4256.05,159.58,4096.47
+1015,15-04-2024 19:43,22-04-2024 19:43,329,Customer_66,Home Office,South,Clothing,Shirt,4,1810.23,658,1152.23
+1016,01-06-2024 06:26,02-06-2024 06:26,322,Customer_15,Corporate,South,Furniture,Shirt,6,1377.98,63.54,1314.44
+1017,12-01-2024 03:00,16-01-2024 03:00,214,Customer_32,Corporate,East,Clothing,Laptop,6,3133.26,816.83,2316.43
+1018,03-01-2024 03:02,08-01-2024 03:02,366,Customer_13,Consumer,South,Furniture,Phone,8,3027.2,64.81,2962.39
+1019,19-02-2024 20:20,21-02-2024 20:20,216,Customer_63,Home Office,North,Furniture,Phone,10,4889.56,646.89,4242.67
+1020,19-09-2024 23:01,26-09-2024 23:01,257,Customer_36,Consumer,West,Electronics,Chair,8,3811.97,913.05,2898.92
+1021,04-02-2024 19:01,09-02-2024 19:01,324,Customer_53,Corporate,South,Electronics,Table,4,2838.51,301.38,2537.13
+1022,07-10-2024 02:55,13-10-2024 02:55,358,Customer_50,Corporate,South,Clothing,Table,10,4822.4,617.14,4205.26
+1023,28-06-2024 23:20,03-07-2024 23:20,279,Customer_49,Home Office,North,Furniture,Chair,9,1066.66,196.37,870.29
+1024,24-01-2024 18:40,30-01-2024 18:40,243,Customer_21,Home Office,East,Furniture,Laptop,6,2353.83,154.28,2199.55
+1025,14-12-2024 04:54,21-12-2024 04:54,200,Customer_30,Home Office,South,Clothing,Chair,2,1772.32,747.81,1024.51
+1026,23-09-2024 10:37,28-09-2024 10:37,239,Customer_65,Consumer,East,Furniture,Shirt,6,2311.77,832.58,1479.19
+1027,31-07-2024 11:43,06-08-2024 11:43,298,Customer_10,Consumer,West,Furniture,Phone,5,4949.53,500.02,4449.51
+1028,13-04-2024 02:27,20-04-2024 02:27,294,Customer_16,Corporate,North,Furniture,Table,9,1174.73,72.08,1102.65
+1029,04-03-2024 04:51,06-03-2024 04:51,277,Customer_56,Corporate,West,Clothing,Chair,7,3926.85,322.62,3604.23
+1030,07-04-2024 23:39,08-04-2024 23:39,231,Customer_38,Home Office,West,Electronics,Phone,4,4721.77,832.13,3889.64
+1031,19-12-2024 19:06,23-12-2024 19:06,395,Customer_62,Home Office,East,Electronics,Chair,2,3165.97,279.23,2886.74
+1032,09-09-2024 15:00,13-09-2024 15:00,395,Customer_57,Corporate,West,Clothing,Laptop,1,1246.98,326.01,920.97
+1033,08-05-2024 14:14,14-05-2024 14:14,363,Customer_60,Home Office,West,Furniture,Chair,4,1175.52,521.01,654.51
+1034,06-11-2024 06:15,07-11-2024 06:15,352,Customer_38,Home Office,West,Electronics,Chair,4,518.28,842.93,-324.65
+1035,19-09-2024 06:39,22-09-2024 06:39,333,Customer_47,Corporate,North,Clothing,Table,6,2264.02,660.71,1603.31
+1036,28-03-2024 06:03,02-04-2024 06:03,378,Customer_7,Corporate,West,Clothing,Laptop,7,525.68,848.26,-322.58
+1037,11-11-2024 18:03,17-11-2024 18:03,260,Customer_45,Consumer,East,Clothing,Table,10,4006.85,637.62,3369.23
+1038,08-01-2024 08:09,12-01-2024 08:09,344,Customer_58,Home Office,East,Electronics,Table,5,1129.4,810.87,318.53
+1039,07-12-2024 13:09,11-12-2024 13:09,289,Customer_80,Home Office,North,Furniture,Phone,10,2836.74,601.25,2235.49
+1040,26-09-2024 02:25,30-09-2024 02:25,250,Customer_36,Consumer,North,Electronics,Chair,7,3294.36,976,2318.36
+1041,22-09-2024 02:07,26-09-2024 02:07,280,Customer_54,Home Office,East,Electronics,Laptop,10,1016.46,541.09,475.37
+1042,18-06-2024 01:25,24-06-2024 01:25,374,Customer_46,Home Office,North,Furniture,Chair,10,771.53,433.79,337.74
+1043,10-11-2024 12:19,16-11-2024 12:19,340,Customer_60,Consumer,South,Clothing,Shirt,6,2263.02,839.43,1423.59
+1044,01-04-2024 20:26,07-04-2024 20:26,232,Customer_61,Corporate,East,Furniture,Phone,1,1018.2,618.96,399.24
+1045,31-08-2024 18:16,03-09-2024 18:16,263,Customer_4,Home Office,East,Furniture,Phone,1,3766.7,460.79,3305.91
+1046,13-12-2024 14:58,18-12-2024 14:58,343,Customer_33,Corporate,South,Electronics,Table,7,1209.6,773.81,435.79
+1047,14-04-2024 20:17,21-04-2024 20:17,231,Customer_58,Home Office,West,Electronics,Laptop,1,602.71,605.09,-2.38
+1048,11-12-2024 13:49,15-12-2024 13:49,303,Customer_80,Consumer,West,Furniture,Table,9,1320.23,719.98,600.25
+1049,05-11-2024 01:28,12-11-2024 01:28,212,Customer_44,Home Office,North,Furniture,Shirt,2,2676.56,350.36,2326.2
+1050,15-07-2024 04:17,21-07-2024 04:17,301,Customer_74,Consumer,West,Furniture,Chair,3,2785.09,676.01,2109.08
+1051,10-02-2024 21:46,15-02-2024 21:46,311,Customer_39,Consumer,West,Clothing,Chair,7,2522.56,257.8,2264.76
+1052,24-10-2024 22:11,31-10-2024 22:11,244,Customer_67,Consumer,East,Clothing,Table,7,842.45,458.27,384.18
+1053,14-08-2024 12:59,15-08-2024 12:59,224,Customer_31,Consumer,North,Electronics,Shirt,5,2032.14,200.7,1831.44
+1054,16-08-2024 08:11,19-08-2024 08:11,321,Customer_49,Consumer,West,Clothing,Phone,5,2956.62,838.45,2118.17
+1055,15-08-2024 01:16,16-08-2024 01:16,355,Customer_23,Consumer,West,Electronics,Table,6,4000.85,379.48,3621.37
+1056,19-05-2024 20:09,22-05-2024 20:09,225,Customer_35,Home Office,South,Electronics,Chair,2,1658.72,101.64,1557.08
+1057,25-03-2024 22:27,01-04-2024 22:27,382,Customer_13,Corporate,West,Clothing,Shirt,8,4408.91,558.9,3850.01
+1058,12-09-2024 17:45,15-09-2024 17:45,382,Customer_67,Corporate,East,Furniture,Chair,10,3605.85,796.85,2809
+1059,29-09-2024 22:39,01-10-2024 22:39,220,Customer_42,Consumer,West,Furniture,Table,8,3625.43,102.39,3523.04
+1060,23-03-2024 19:11,24-03-2024 19:11,266,Customer_3,Home Office,North,Furniture,Shirt,3,2955.48,264.96,2690.52
+1061,17-07-2024 13:02,18-07-2024 13:02,346,Customer_3,Corporate,East,Clothing,Laptop,4,1725.28,705.42,1019.86
+1062,11-07-2024 06:15,16-07-2024 06:15,240,Customer_64,Corporate,East,Furniture,Phone,6,2814.73,206.44,2608.29
+1063,27-08-2024 22:30,03-09-2024 22:30,319,Customer_55,Corporate,East,Clothing,Laptop,4,2568.65,215.35,2353.3
+1064,08-09-2024 21:09,15-09-2024 21:09,373,Customer_78,Corporate,South,Furniture,Shirt,2,1964.59,387.8,1576.79
+1065,02-05-2024 16:17,03-05-2024 16:17,381,Customer_42,Corporate,North,Clothing,Laptop,9,2645.72,952.35,1693.37
+1066,03-05-2024 02:53,09-05-2024 02:53,305,Customer_49,Consumer,East,Furniture,Laptop,8,2188.44,785.64,1402.8
+1067,03-06-2024 00:47,05-06-2024 00:47,259,Customer_39,Corporate,East,Furniture,Phone,1,1554.41,893.86,660.55
+1068,23-11-2024 23:00,25-11-2024 23:00,374,Customer_67,Corporate,North,Electronics,Laptop,9,4632.21,698.08,3934.13
+1069,15-02-2024 12:09,20-02-2024 12:09,372,Customer_43,Corporate,South,Clothing,Table,10,4862.46,909.45,3953.01
+1070,29-12-2024 10:38,03-01-2025 10:38,334,Customer_5,Home Office,West,Electronics,Shirt,1,819.9,620.67,199.23
+1071,01-11-2024 09:35,05-11-2024 09:35,398,Customer_1,Corporate,South,Electronics,Table,1,1695.26,556.55,1138.71
+1072,25-12-2024 01:54,26-12-2024 01:54,360,Customer_51,Home Office,West,Electronics,Laptop,4,2300.19,916.66,1383.53
+1073,01-04-2024 13:32,02-04-2024 13:32,344,Customer_27,Corporate,West,Electronics,Table,4,1749.1,727.09,1022.01
+1074,11-06-2024 20:20,16-06-2024 20:20,347,Customer_47,Consumer,East,Furniture,Shirt,2,3832.63,487.01,3345.62
+1075,25-10-2024 06:23,01-11-2024 06:23,337,Customer_37,Home Office,North,Furniture,Chair,5,2958.5,994.55,1963.95
+1076,08-11-2024 20:44,13-11-2024 20:44,358,Customer_16,Corporate,South,Clothing,Phone,2,2777.74,880.6,1897.14
+1077,15-06-2024 20:37,16-06-2024 20:37,322,Customer_40,Home Office,West,Electronics,Laptop,10,1900.04,901.69,998.35
+1078,29-04-2024 21:32,30-04-2024 21:32,354,Customer_70,Home Office,East,Electronics,Shirt,5,1267.94,504.6,763.34
+1079,09-07-2024 07:55,12-07-2024 07:55,245,Customer_15,Corporate,West,Electronics,Laptop,7,3275.28,180.23,3095.05
+1080,19-12-2024 07:25,21-12-2024 07:25,299,Customer_48,Home Office,West,Clothing,Table,6,4698.59,822.73,3875.86
+1081,02-12-2024 02:27,08-12-2024 02:27,293,Customer_10,Consumer,South,Furniture,Chair,10,2781.43,897.64,1883.79
+1082,27-10-2024 01:24,31-10-2024 01:24,399,Customer_49,Corporate,West,Clothing,Phone,4,3749.01,824.29,2924.72
+1083,02-11-2024 10:16,05-11-2024 10:16,223,Customer_8,Home Office,West,Furniture,Phone,8,3190.15,958.94,2231.21
+1084,21-12-2024 10:17,23-12-2024 10:17,282,Customer_49,Home Office,North,Electronics,Laptop,4,3083.95,739.22,2344.73
+1085,09-12-2024 14:27,11-12-2024 14:27,202,Customer_43,Home Office,South,Furniture,Shirt,9,3791.58,638.14,3153.44
+1086,30-01-2024 17:41,01-02-2024 17:41,280,Customer_21,Home Office,West,Furniture,Table,3,3340.69,702.56,2638.13
+1087,31-03-2024 07:45,05-04-2024 07:45,214,Customer_45,Consumer,East,Electronics,Shirt,10,3604.7,754.53,2850.17
+1088,09-01-2024 04:18,10-01-2024 04:18,256,Customer_60,Consumer,West,Electronics,Shirt,3,2726.74,417.19,2309.55
+1089,26-10-2024 07:28,31-10-2024 07:28,342,Customer_39,Corporate,South,Furniture,Phone,3,3865.38,343.11,3522.27
+1090,12-09-2024 02:45,18-09-2024 02:45,304,Customer_39,Corporate,East,Furniture,Laptop,1,4955.94,425.91,4530.03
+1091,12-06-2024 19:22,16-06-2024 19:22,223,Customer_43,Home Office,South,Clothing,Shirt,7,3553.08,808.58,2744.5
+1092,24-09-2024 22:16,29-09-2024 22:16,382,Customer_53,Home Office,South,Clothing,Table,10,1567.8,616.08,951.72
+1093,27-01-2024 19:11,03-02-2024 19:11,335,Customer_74,Corporate,South,Furniture,Chair,10,4270.96,373.11,3897.85
+1094,14-12-2024 17:26,18-12-2024 17:26,262,Customer_55,Consumer,East,Electronics,Table,2,4581.82,980.73,3601.09
+1095,24-12-2024 07:18,27-12-2024 07:18,400,Customer_44,Consumer,South,Furniture,Chair,3,3321.76,162.37,3159.39
+1096,01-08-2024 07:34,06-08-2024 07:34,369,Customer_45,Corporate,North,Clothing,Chair,7,3049.81,979.25,2070.56
+1097,26-04-2024 03:34,02-05-2024 03:34,369,Customer_39,Corporate,North,Furniture,Shirt,5,1885.39,809.49,1075.9
+1098,18-06-2024 20:51,23-06-2024 20:51,250,Customer_69,Corporate,West,Clothing,Laptop,5,1587.31,698.22,889.09
+1099,25-05-2024 22:23,01-06-2024 22:23,391,Customer_33,Corporate,West,Clothing,Laptop,6,4589.93,881.71,3708.22
+1100,06-06-2024 03:58,09-06-2024 03:58,268,Customer_80,Consumer,West,Electronics,Phone,7,4215.27,872.91,3342.36
+1101,15-11-2024 03:16,20-11-2024 03:16,389,Customer_59,Home Office,West,Clothing,Table,8,787.92,464.26,323.66
+1102,06-06-2024 23:47,11-06-2024 23:47,282,Customer_70,Consumer,North,Electronics,Shirt,3,646.25,295.09,351.16
+1103,08-03-2024 09:43,10-03-2024 09:43,348,Customer_4,Home Office,North,Electronics,Phone,9,4908.64,349.19,4559.45
+1104,02-03-2024 13:56,08-03-2024 13:56,312,Customer_35,Home Office,South,Electronics,Shirt,10,4566.55,948.97,3617.58
+1105,22-06-2024 01:51,28-06-2024 01:51,295,Customer_39,Consumer,North,Clothing,Table,8,2643.98,857.99,1785.99
+1106,27-07-2024 18:31,03-08-2024 18:31,261,Customer_44,Corporate,South,Electronics,Laptop,1,841.71,281.28,560.43
+1107,02-08-2024 14:54,08-08-2024 14:54,375,Customer_43,Home Office,South,Clothing,Phone,5,1850.5,622.86,1227.64
+1108,24-07-2024 18:44,25-07-2024 18:44,215,Customer_43,Corporate,East,Furniture,Table,3,4565.61,805.66,3759.95
+1109,13-05-2024 00:16,20-05-2024 00:16,217,Customer_51,Corporate,South,Electronics,Phone,7,1401.48,207.02,1194.46
+1110,14-11-2024 20:32,21-11-2024 20:32,299,Customer_37,Corporate,North,Electronics,Laptop,2,3057.8,937.55,2120.25
+1111,30-09-2024 15:40,01-10-2024 15:40,216,Customer_24,Home Office,North,Electronics,Shirt,2,4060.95,864.19,3196.76
+1112,31-10-2024 23:20,03-11-2024 23:20,310,Customer_17,Home Office,East,Clothing,Shirt,6,910.86,711.72,199.14
+1113,08-07-2024 06:53,12-07-2024 06:53,382,Customer_6,Home Office,East,Electronics,Laptop,4,4424.17,634.17,3790
+1114,27-02-2024 12:00,05-03-2024 12:00,251,Customer_26,Home Office,West,Clothing,Shirt,5,3222.85,783,2439.85
+1115,30-03-2024 18:15,03-04-2024 18:15,320,Customer_49,Home Office,East,Furniture,Table,2,3356.74,844.74,2512
+1116,19-02-2024 09:24,21-02-2024 09:24,398,Customer_28,Corporate,South,Clothing,Shirt,4,3949.78,293.08,3656.7
+1117,01-02-2024 03:49,02-02-2024 03:49,363,Customer_41,Corporate,East,Furniture,Table,8,4640.39,439.46,4200.93
+1118,08-02-2024 00:00,09-02-2024 00:00,209,Customer_37,Corporate,East,Clothing,Shirt,4,2780.53,932.82,1847.71
+1119,11-02-2024 11:08,15-02-2024 11:08,292,Customer_42,Consumer,West,Clothing,Shirt,8,4620.85,508.39,4112.46
